@@ -72,7 +72,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/generic_ramdisk.mk)
 
 # Init files
 PRODUCT_PACKAGES += \
-	fstab.mt6789_vendor_ramdisk
+	fstab.mt6789.vendor_ramdisk
 
 # Overlays
 PRODUCT_PACKAGES += \
