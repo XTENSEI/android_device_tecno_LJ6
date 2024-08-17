@@ -18,6 +18,9 @@ ro.vendor.bt.platform=connac1x
 ro.vendor.mtk.bt_sap_enable=true
 vendor.bluetooth.ldac.abr=true
 
+# Bluetooth
+bluetooth.hci.erroneous_data_reporting.enabled=false
+
 # Camera
 camera.disable_zsl_mode=1
 persist.vendor.camera3.pipeline.bufnum.base.imgo=4
@@ -122,6 +125,16 @@ ro.hardware.kmsetkey=trustonic
 # Lights
 ro.vendor.transsion.backlight_12bit=1
 
+# LMK
+ro.lmk.kill_heaviest_task=true
+ro.lmk.kill_timeout_ms=100
+ro.lmk.psi_complete_stall_ms=150
+ro.lmk.swap_free_low_percentage=20
+ro.lmk.swap_util_max=90
+ro.lmk.thrashing_limit=25
+ro.lmk.thrashing_limit_decay=50
+ro.lmk.debug=false
+
 # Neural Networks
 debug.mtk_tflite.target_nnapi=29
 ro.vendor.mtk_nn.option=A,B,C,D,E,F,G,Z
@@ -193,6 +206,12 @@ debug.sf.earlyGl.sf.duration=27600000
 debug.sf.earlyGl.app.duration=20000000
 debug.sf.hwc.min.duration=23000000
 debug.sf.enable_hwc_vds=0
+
+# IncrementalFS
+ro.incremental.enable=yes
+
+# MTE
+arm64.memtag.process.system_server=off
 
 # TEE
 ro.vendor.mtk_trustonic_tee_support=1
