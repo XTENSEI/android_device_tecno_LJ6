@@ -243,6 +243,7 @@ PRODUCT_VENDOR_LINKER_CONFIG_FRAGMENTS += \
 PRODUCT_ENFORCE_RRO_TARGETS := *
 PRODUCT_PACKAGES += \
     FrameworkResOverlayLJ6 \
+    SettingsResOverlayLJ6 \
     SystemUIResOverlayLJ6 \
     TetheringResOverlayLJ6
 
