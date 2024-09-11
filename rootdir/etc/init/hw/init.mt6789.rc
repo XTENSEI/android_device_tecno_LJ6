@@ -71,43 +71,11 @@ on late-init
 
 # mount different fs start
 
+# initialize powerHAL when boot is completed
+on property:sys.boot_completed=1
+    setprop vendor.mediatek.powerhal.init 1
+
 on charger
-
-    #MD:delete XLBELHQQS-6425 for cache by xiaoxiang.xiong 20220616 start
-    #exec /system/bin/e2fsck -f -p /dev/block/by-name/cache
-    #mount ext4 /dev/block/by-name/cache /cache rw wait
-    #MD:delete XLBELHQQS-6425 for cache by xiaoxiang.xiong 20220616 end
-    chmod 0660 /dev/spm
-    chown system system /dev/spm
-    start spm_script
-    chmod 0666 /dev/kmsg
-    chmod 0775 /mnt/vendor
-    mkdir /mnt/vendor/nvcfg
-    mount ext4 /dev/block/by-name/nvcfg /mnt/vendor/nvcfg rw wait
-    chown system system /mnt/vendor/nvcfg
-    chmod 0771 /mnt/vendor/nvcfg
-    restorecon_recursive /mnt/vendor/nvcfg
-    write /sys/devices/platform/battery_meter/FG_daemon_log_level 7
-    write /sys/bus/platform/devices/battery/FG_daemon_log_level 7
-    # Permissions for System Server and daemons.
-    chown system system /sys/power/autosleep
-    chown system system /sys/power/state
-    chown system system /sys/power/wakeup_count
-    chown radio wakelock /sys/power/wake_lock
-    chown radio wakelock /sys/power/wake_unlock
-    chmod 0660 /sys/power/state
-    chmod 0660 /sys/power/wake_lock
-    chmod 0660 /sys/power/wake_unlock
-    chmod 0660 /sys/power/wakeup_count
-    write /sys/power/pm_freeze_timeout 2000
-
-    start fuelgauged
-    start fuelgauged_nvram
-
-    chown system system /sys/class/leds/lcd-backlight/brightness
-    chown system system /sys/class/leds/red/brightness
-    chown system system /sys/class/leds/green/brightness
-
     # Stop bootprof
     write /proc/bootprof "0"
 
@@ -1088,6 +1056,9 @@ on property:sys.boot_completed=1
     write /sys/block/sdc/queue/iostats 1
     write /sys/block/sdc/queue/read_ahead_kb 512
 # STD: hao.lv5 add atomic storage 2.0 20240305 start
+on property:sys.boot_completed=1
+    restart android-hardware-media-c2-hal-1-2
+
 on property:sys.boot_completed=1 && property:ro.vendor.low_latency_sched_enable=false
     write /sys/block/sdc/queue/nr_requests 128
 on property:sys.boot_completed=1
