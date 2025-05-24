@@ -366,6 +366,7 @@ PRODUCT_COPY_FILES += \
 
 # VNDK
 PRODUCT_PACKAGES += \
+    libbase_shim \
     libbinder-v32 \
     libhidlbase-v32 \
     libstagefright_foundation-v32 \
