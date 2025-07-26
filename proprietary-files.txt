@@ -232,6 +232,11 @@ vendor/etc/audio_param/preset_ringtone.bin
 vendor/etc/audio_param/preset_voice.bin
 vendor/etc/audio_param/preset_voip.bin
 
+# Gatekeeper
+vendor/lib64/hw/libMcGatekeeper.so;SYMLINK=vendor/lib64/hw/gatekeeper.trustonic.so
+vendor/lib64/hw/libSoftGatekeeper.so;SYMLINK=vendor/lib64/hw/gatekeeper.default.so
+vendor/lib64/libMcClient.so
+
 # Firmware
 vendor/firmware/BT_FW.cfg
 vendor/firmware/WIFI_RAM_CODE_soc2_2_1d_1.bin
