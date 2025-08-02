@@ -217,12 +217,6 @@ PRODUCT_PACKAGES += \
     init.sensor_2_0.rc \
     ueventd.mt6789.rc
 
-# Overlays
-PRODUCT_ENFORCE_RRO_TARGETS := *
-PRODUCT_PACKAGES += \
-    FrameworkResOverlayLJ6 \
-    SystemUIResOverlayLJ6
-
 # Lights
 PRODUCT_PACKAGES += \
     android.hardware.lights-service.transsion
@@ -246,6 +240,12 @@ PRODUCT_PACKAGES += \
 # Linker
 PRODUCT_VENDOR_LINKER_CONFIG_FRAGMENTS += \
     $(LOCAL_PATH)/configs/linker.config.json
+
+# Overlays
+PRODUCT_ENFORCE_RRO_TARGETS := *
+PRODUCT_PACKAGES += \
+    FrameworkResOverlayLJ6 \
+    SystemUIResOverlayLJ6
 
 # Media
 PRODUCT_PACKAGES += \
