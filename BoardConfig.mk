@@ -246,5 +246,9 @@ WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 # Workaround to make lineage's soong generator work
 TARGET_KERNEL_SOURCE := $(COMMON_GKI_PATH)/kernel-headers
 
+# Properties
+TARGET_SYSTEM_PROP += $(DEVICE_PATH)/configs/properties/system.prop
+TARGET_VENDOR_PROP += $(DEVICE_PATH)/configs/properties/vendor.prop
+
 # Inherit the proprietary files
 include vendor/tecno/LH7n/BoardConfigVendor.mk
