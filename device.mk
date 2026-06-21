@@ -602,6 +602,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.vibrator-service.transsion    
 
+# USB
+PRODUCT_PACKAGES += \
+    android.hardware.usb-service.transsion
+
 # Wi-Fi
 PRODUCT_PACKAGES += \
     libwifi-hal-wrapper:64 \
