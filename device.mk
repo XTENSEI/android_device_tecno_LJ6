@@ -591,6 +591,10 @@ PRODUCT_PACKAGES += \
    vndservicemanager \
    vndservice
 
+# Vibrator
+PRODUCT_PACKAGES += \
+    android.hardware.vibrator-service.transsion    
+
 # Wi-Fi
 PRODUCT_PACKAGES += \
     libwifi-hal-wrapper:64 \
