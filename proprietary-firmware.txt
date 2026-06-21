@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise, are
-## from LH7n-H894JKLM-U-GL-250416V781
+## from LJ6 stock firmware (MT6789 / Helio G100 Ultimate)
 
 dpm.img;AB
 gz.img;AB
