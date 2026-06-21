@@ -148,8 +148,8 @@ PRODUCT_VENDOR_PROPERTIES += \
 
 # FastbootD
 PRODUCT_PACKAGES += \
-    android.hardware.fastboot@1.1-impl-mock \
-    fastbootd
+    android.hardware.fastboot@1.1-impl-mock:64 \
+    fastbootd:64
 
 # Fingerprint
 PRODUCT_PACKAGES += \
@@ -157,15 +157,15 @@ PRODUCT_PACKAGES += \
 
 # Gatekeeper
 PRODUCT_PACKAGES += \
-    android.hardware.gatekeeper@1.0-impl \
+    android.hardware.gatekeeper@1.0-impl:64 \
     android.hardware.gatekeeper@1.0-service
 
 # GNSS
 PRODUCT_PACKAGES += \
-    android.hardware.gnss.measurement_corrections@1.1.vendor \
-    android.hardware.gnss.visibility_control@1.0.vendor \
-    android.hardware.gnss@1.1.vendor \
-    android.hardware.gnss@2.1.vendor \
+    android.hardware.gnss.measurement_corrections@1.1.vendor:64 \
+    android.hardware.gnss.visibility_control@1.0.vendor:64 \
+    android.hardware.gnss@1.1.vendor:64 \
+    android.hardware.gnss@2.1.vendor:64 \
     android.hardware.gnss-V1-ndk.vendor
 
 PRODUCT_PACKAGES += \
@@ -179,14 +179,15 @@ PRODUCT_PACKAGES += \
 
 # HIDL
 PRODUCT_PACKAGES += \
-    android.hidl.base@1.0 \
-    android.hidl.allocator@1.0 \
-    android.hidl.base@1.0.vendor \
-    android.hidl.allocator@1.0.vendor \
-    libhidlmemory.vendor \
-    libhidltransport \
-    libhidltransport.vendor \
-    libhwbinder.vendor
+    android.hidl.base@1.0:64 \
+    android.hidl.allocator@1.0:64 \
+    android.hidl.base@1.0.vendor:64 \
+    android.hidl.allocator@1.0.vendor:64 \
+    libhidlmemory.vendor:64 \
+    libhidltransport:64 \
+    libhidltransport.vendor:64 \
+    libhwbinder:64 \
+    libhwbinder.vendor:64
 
 # IMS
 $(call inherit-product, vendor/mediatek/ims/ims.mk)
@@ -200,11 +201,11 @@ PRODUCT_PACKAGES += \
     android.hardware.memtrack-service.mediatek-mali
 
 PRODUCT_PACKAGES += \
-    android.hardware.graphics.allocator@4.0.vendor \
-    android.frameworks.sensorservice@1.0.vendor \
-    android.hardware.graphics.mapper@4.0.vendor \
-    libhwc2on1adapter \
-    libhwc2onfbadapter \
+    android.hardware.graphics.allocator@4.0.vendor:64 \
+    android.frameworks.sensorservice@1.0.vendor:64 \
+    android.hardware.graphics.mapper@4.0.vendor:64 \
+    libhwc2on1adapter:64 \
+    libhwc2onfbadapter:64 \
     libdrm.vendor
 
 # DRM
@@ -285,15 +286,15 @@ PRODUCT_PACKAGES += \
     libcodec2_vndk.vendor:64 \
     libeffects:64 \
     libeffectsconfig.vendor:64 \
-    libavservices_minijail_vendor \
-    libstagefright_softomx_plugin.vendor \
-    libsfplugin_ccodec_utils.vendor \
-    libcodec2_soft_common.vendor \
+    libavservices_minijail_vendor:64 \
+    libstagefright_softomx_plugin.vendor:64 \
+    libsfplugin_ccodec_utils.vendor:64 \
+    libcodec2_soft_common.vendor:64 \
     libflatbuffers-cpp.vendor
 
 PRODUCT_PACKAGES += \
     libchrome.vendor \
-    libminijail \
+    libminijail:64 \
     libminijail.vendor
 
 PRODUCT_COPY_FILES += \
@@ -302,8 +303,8 @@ PRODUCT_COPY_FILES += \
 
 # Neural networks
 PRODUCT_PACKAGES += \
-    android.hardware.neuralnetworks@1.0.vendor \
-    android.hardware.neuralnetworks@1.3.vendor \
+    android.hardware.neuralnetworks@1.0.vendor:64 \
+    android.hardware.neuralnetworks@1.3.vendor:64 \
     libtextclassifier_hash.vendor
 
 # Permissions
@@ -360,8 +361,8 @@ PRODUCT_PACKAGES += \
     android.hardware.power-service.pixel-libperfmgr
 
 PRODUCT_PACKAGES += \
-    vendor.mediatek.hardware.mtkpower@1.2-service.stub \
-    vendor.mediatek.hardware.mtkpower@1.0.vendor \
+    vendor.mediatek.hardware.mtkpower@1.2-service.stub:64 \
+    vendor.mediatek.hardware.mtkpower@1.0.vendor:64 \
     vendor.mediatek.hardware.mtkpower@1.1.vendor
 
 PRODUCT_PACKAGES += \
@@ -369,8 +370,8 @@ PRODUCT_PACKAGES += \
 
 # Power
 PRODUCT_PACKAGES += \
-    libmtkperf_client_vendor \
-    libmtkperf_client \
+    libmtkperf_client_vendor:64 \
+    libmtkperf_client:64 \
     libpower.vendor
 
 # Power configurations
@@ -389,7 +390,7 @@ PRODUCT_COPY_FILES += \
 
 # Radio
 PRODUCT_PACKAGES += \
-    android.hardware.radio.config@1.3.vendor \
+    android.hardware.radio.config@1.3.vendor:64 \
     android.hardware.radio@1.6.vendor
 
 PRODUCT_PACKAGES += \
@@ -404,7 +405,7 @@ PRODUCT_PACKAGES += \
     libexpat.vendor \
     libunwindstack.vendor \
     libchrome.vendor:64 \
-    libcurl.vendor \
+    libcurl.vendor:64 \
     libexif.vendor \
     libdng_sdk.vendor \
     liblz4.vendor \
@@ -430,11 +431,11 @@ PRODUCT_PACKAGES += \
 
 # Sensors
 PRODUCT_PACKAGES += \
-    libsensorndkbridge \
-    android.hardware.sensors@1.0.vendor \
-    android.hardware.sensors@2.1.vendor \
-    android.frameworks.sensorservice@1.0 \
-    android.frameworks.sensorservice@1.0.vendor \
+    libsensorndkbridge:64 \
+    android.hardware.sensors@1.0.vendor:64 \
+    android.hardware.sensors@2.1.vendor:64 \
+    android.frameworks.sensorservice@1.0:64 \
+    android.frameworks.sensorservice@1.0.vendor:64 \
     android.hardware.sensors@2.1-service.multihal \
     android.hardware.sensors@2.0-ScopedWakelock.vendor
 
@@ -462,12 +463,12 @@ PRODUCT_COPY_FILES += \
 
 # VNDK
 PRODUCT_PACKAGES += \
-    libbase_shim \
-    libbinder-v32 \
-    libhidlbase-v32 \
-    libhidlbase_shim \
-    libhidlmemory.vendor \
-    libstagefright_foundation-v33 \
+    libbase_shim:64 \
+    libbinder-v32:64 \
+    libhidlbase-v32:64 \
+    libhidlbase_shim:64 \
+    libhidlmemory.vendor:64 \
+    libstagefright_foundation-v33:64 \
     libprocessgroup_shim:64 \
     libutils-v32
 
@@ -489,7 +490,7 @@ PRODUCT_PACKAGES += \
 
 # Wi-Fi
 PRODUCT_PACKAGES += \
-    libwifi-hal-wrapper \
+    libwifi-hal-wrapper:64 \
     wpa_supplicant \
     lib_driver_cmd_mt66xx \
     hostapd \
@@ -498,8 +499,8 @@ PRODUCT_PACKAGES += \
     libkeystore-engine-wifi-hidl:64
     
 PRODUCT_PACKAGES += \
-    android.hardware.tetheroffload.config@1.0.vendor \
-    android.hardware.tetheroffload.control@1.0.vendor \
+    android.hardware.tetheroffload.config@1.0.vendor:64 \
+    android.hardware.tetheroffload.control@1.0.vendor:64 \
     android.hardware.tetheroffload.control@1.1.vendor
 
 PRODUCT_COPY_FILES += \
