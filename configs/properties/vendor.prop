@@ -155,7 +155,7 @@ ro.lmk.thrashing_limit_decay=50
 ro.lmk.debug=false
 
 # MTE
-arm64.memtag.process.system_server=off
+persist.arm64.memtag.system_server=off
 
 # Neural Networks
 debug.mtk_tflite.target_nnapi=29
