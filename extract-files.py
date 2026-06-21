@@ -18,7 +18,6 @@ namespace_imports = [
     'device/tecno/LH7n',
     'hardware/mediatek',
     'hardware/mediatek/libmtkperf_client',
-    'hardware/mediatek/libaedv',
     'hardware/millennium',
 ]
 
