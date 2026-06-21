@@ -475,8 +475,10 @@ PRODUCT_PACKAGES += \
     wpa_supplicant \
     lib_driver_cmd_mt66xx \
     hostapd \
-    android.hardware.wifi-service
-
+    android.hardware.wifi-service \
+    libkeystore-wifi-hidl:64 \
+    libkeystore-engine-wifi-hidl:64
+    
 PRODUCT_PACKAGES += \
     android.hardware.tetheroffload.config@1.0.vendor \
     android.hardware.tetheroffload.control@1.0.vendor \
