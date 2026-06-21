@@ -15,3 +15,5 @@ dalvik.vm.image-dex2oat-threads=6
 # Zygote
 zygote.critical_window.minute=10
 
+# Zygote
+zygote.critical_window.minute=10
