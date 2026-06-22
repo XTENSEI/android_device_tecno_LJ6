@@ -19,6 +19,13 @@ AB_OTA_PARTITIONS := \
     product \
     system \
     system_ext \
+    tr_carrier \
+    tr_company \
+    tr_mi \
+    tr_preload \
+    tr_product \
+    tr_region \
+    tr_theme \
     vbmeta \
     vbmeta_system \
     vbmeta_vendor \
@@ -465,7 +472,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf
 
 # Shipping API level
-PRODUCT_SHIPPING_API_LEVEL := 33
+PRODUCT_SHIPPING_API_LEVEL := 35
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
