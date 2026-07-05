@@ -384,6 +384,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     mdota_symlink
 
+PRODUCT_PACKAGES += \
+    mdota_symlink
+
+
 # Required for QPR3
 PRODUCT_PACKAGES += \
     libexpat.vendor \
