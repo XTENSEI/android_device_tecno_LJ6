@@ -234,6 +234,9 @@ ro.vendor.mtk_mvpu_security_support=0
 ro.vendor.mtk_ovl_bringup=0
 ro.vendor.mtk_wfd_support=1
 
+# MTE
+arm64.memtag.process.system_server=off
+
 # Neural Networks
 debug.mtk_tflite.target_nnapi=29
 ro.vendor.mtk_nn.option=A,B,C,D,E,F,G,Z
