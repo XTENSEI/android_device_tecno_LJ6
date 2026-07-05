@@ -473,6 +473,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libwifi-hal-wrapper \
     wpa_supplicant \
+    lib_driver_cmd_mt66xx \
     hostapd \
     android.hardware.wifi-service
 
