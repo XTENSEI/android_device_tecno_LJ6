@@ -74,6 +74,9 @@ TARGET_SCREEN_DENSITY := 440
 # Graphics
 TARGET_USES_VULKAN := true
 
+# Graphics
+TARGET_USES_VULKAN := true
+
 # Kernel
 TARGET_NO_KERNEL_OVERRIDE := true
 LOCAL_KERNEL := $(KERNEL_PATH)/Image.gz
