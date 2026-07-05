@@ -148,7 +148,7 @@ PRODUCT_VENDOR_PROPERTIES += \
 
 # FastbootD
 PRODUCT_PACKAGES += \
-    android.hardware.fastboot@1.1-impl-mock:64 \
+    android.hardware.fastboot-service.example_recovery \
     fastbootd:64
 
 # Fingerprint
