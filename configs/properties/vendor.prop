@@ -296,6 +296,9 @@ ro.vendor.mtk.sensor.support=yes
 ro.soc.manufacturer=Mediatek
 ro.soc.model=MT6789V/CD
 
+# Gatekeeper
+ro.hardware.gatekeeper=trustonic
+
 # SurfaceFlinger
 debug.sf.auto_latch_unsignaled=0
 debug.sf.disable_client_composition_cache=1
